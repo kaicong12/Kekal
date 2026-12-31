@@ -14,29 +14,34 @@ Allow: /service
 Allow: /about-us
 
 # AI crawlers: explicitly allowed so AI search engines can find and cite us.
-# Same admin/API disallows as everyone else.
+# Same admin/API rules as everyone else, including the /api/motorcycles exception.
 User-agent: GPTBot
 Allow: /
+Allow: /api/motorcycles
 Disallow: /api/
 Disallow: /admin/
 
 User-agent: ClaudeBot
 Allow: /
+Allow: /api/motorcycles
 Disallow: /api/
 Disallow: /admin/
 
 User-agent: PerplexityBot
 Allow: /
+Allow: /api/motorcycles
 Disallow: /api/
 Disallow: /admin/
 
 User-agent: Google-Extended
 Allow: /
+Allow: /api/motorcycles
 Disallow: /api/
 Disallow: /admin/
 
 User-agent: CCBot
 Allow: /
+Allow: /api/motorcycles
 Disallow: /api/
 Disallow: /admin/
 
