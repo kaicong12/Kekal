@@ -13,5 +13,32 @@ Allow: /contact
 Allow: /service
 Allow: /about-us
 
+# AI crawlers: explicitly allowed so AI search engines can find and cite us.
+# Same admin/API disallows as everyone else.
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+User-agent: CCBot
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
 # Sitemap location
 Sitemap: https://www.motorkekal.com/sitemap.xml
